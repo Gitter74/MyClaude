@@ -1,0 +1,38 @@
+# Secrets / auth
+.credentials.json
+settings.local.json
+daemon-auth-*
+mcp-needs-auth-cache.json
+
+# Session transcripts & history (private conversation data)
+history.jsonl
+projects/*
+!projects/*/
+projects/*/*
+!projects/*/memory/
+file-history/
+paste-cache/
+session-env/
+sessions/
+shell-snapshots/
+jobs/
+
+# Runtime / cache / logs
+backups/
+cache/
+chrome/
+daemon/
+daemon.log
+debug/
+downloads/
+plugins/
+mcp-servers/
+state/
+telemetry/
+stats-cache.json
+.last-cleanup
+.last-update-result.json
+
+# Synced/trashed skill copies (managed by Claude)
+skills/.trash/
+skills/synced/

@@ -1,0 +1,1 @@
+- [MSE local tools](mse-local-tools.md) — Tools\ copied into this workarea; Mse.ps1 start works here; recorder runs until MSE closes

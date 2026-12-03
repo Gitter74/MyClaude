@@ -1,0 +1,5 @@
+- [Welk csproj wordt gebouwd](csproj-mist-bestanden.md) — nieuwe .cs-bestanden horen in "BoschertCNC - WithLib.csproj"; BoschertCNC.csproj is verouderd en bouwt niet.
+- [DiagViewer-bron voor HMI-logs](reference_diagviewer-bron-m4020.md) — connection "local", bron "m4020" (niet realtime); tijden in UTC.
+- [Tonen met pijl](feedback_toon-met-pijl.md) — "toon mij waar X staat": TestHook-pijl (`arrow`/`arrowoff` via PcApp command), 2 s per klikstap.
+- [AssistantGateway Combi_Machine3](reference_assistantgateway-combi3.md) — remote CombiLaser via gateway 7.134.41.29: boschert__GetState/fs_*/diagviewer, HMI op B:\BoschertCNC2.
+- [Bestanden in sessiemap](feedback_files-in-session-folder.md) — gevraagde bestanden altijd in de map waar de sessie startte (tenzij anders opgegeven), niet in scratchpad.

@@ -1,0 +1,79 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__CodesysServer",
+      "Bash(ls:*)",
+      "Edit(//**/*.md)",
+      "Edit(//**/*.txt)"
+    ],
+    "ask": [
+      "mcp__CodesysServer__SaveProject",
+      "mcp__CodesysServer__SaveProjectAs",
+      "mcp__CodesysServer__SaveAsCompiledLibrary",
+      "mcp__CodesysServer__CloseProject"
+    ],
+    "additionalDirectories": [
+      "G:\\AI",
+      "R:\\"
+    ]
+  },
+  "model": "opus",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NonInteractive -File \"G:/AI/Logs/log_hook.ps1\" UserPromptSubmit",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NonInteractive -File \"G:/AI/Logs/log_hook.ps1\" PreToolUse",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NonInteractive -File \"G:/AI/Logs/log_hook.ps1\" PostToolUse",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NonInteractive -File \"G:/AI/Logs/log_hook.ps1\" Notification",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "effortLevel": "high",
+  "autoUpdatesChannel": "latest",
+  "voice": {
+    "enabled": true,
+    "mode": "hold"
+  },
+  "skipDangerousModePermissionPrompt": true,
+  "theme": "dark",
+  "switchModelsOnFlag": false,
+  "voiceEnabled": true
+}

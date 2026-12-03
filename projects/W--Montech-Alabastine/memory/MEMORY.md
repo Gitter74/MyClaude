@@ -1,0 +1,2 @@
+- [Project: Alabastine pot palletizer (SERAD)](project_alabastine.md) — Montech machines L11R_V10 / L16L_V10, SERAD multitasking, not CODESYS.
+- [SERAD project layout](reference_serad_layout.md) — file extensions, where to read what.

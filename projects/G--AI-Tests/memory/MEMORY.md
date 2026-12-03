@@ -1,0 +1,1 @@
+- [Windows Git Bash: /dev/null, geen nul](windows-git-bash-null.md) — altijd /dev/null, nooit > nul/2> nul, geen gereserveerde Windows-bestandsnamen

@@ -1,0 +1,13 @@
+- [Pecker_ME22 aanvoer + kleppenspreider herbouw](pecker-me22-aanvoer-herbouw.md) — nieuwe FB_Aanvoer_TB1/TB2 + IO-kleppenspreider in Pecker_ME22_4 (poort 52301), incl. ontwerpkeuzes en restpunten
+- [CODESYS: save zonder vragen](codesys-save-zonder-vragen.md) — na schone compile meteen SaveProject, niet vragen
+- [PAG101 herbereken stapelpatroon bij verlaten](pag101-regenereer-stapelpatroon-bij-verlaten.md) — quit-page hook roept PRG_BerekenStapelinfo_Pecker aan
+- [CODESYS MCP edit-tools](codesys-mcp-edit-tools.md) — ChangeCode faalt altijd; gebruik WriteCode/CreateCode (CreateCode vereist uitloggen); ReadVariables kan geen multidim-arrays
+- [Spider-cyclus pauzeren](pecker-spider-cyclus-pauzeren.md) — fbSpiderRobot.i_xPause; PROJ_Pecker.xPauzeCyclus + OR in Trajectory_Spider_1
+- [Patroon/productdata buffers](pecker-patroondata-buffers.md) — actieve data in fbHolder[1].st*, NIET fbDoosPositie (dode locals); PAG101 quit bewaart enkel als doosbreedte>0
+- [Pecker ME2.2→ME2.1 port](pecker-me22-naar-me21-port.md) — code via PLCopenXML-import (52302), HW via scripting node.add(); MCP-build deels kapot op 2.1 (device-read/AddLibrary/RunScript-output); wat nog rest
+- [Pecker meerlagig stapelpatroon](pecker-meerlagig-stapelpatroon.md) — meerdere lagen afleggen: 1 patroonbeeld per laag + DoosPosZ; fix in ProductSettingsNaarCyclus (PAG101 Akzo)
+- [Pecker noodstop → vacuum uit](pecker-noodstop-vacuum-trajectorybits.md) — IF NOT I_EMCY_OK: q_dwTrajectoryBits:=0 in Grijper_Spider_1
+- Actief project heet nu Pecker_ME21_22 (versie-bumps van _17→_20→_21→_22), poort 52301
+- [FB_Aanvoer_TB1 pusher gelijktijdig](fb-aanvoer-tb1-pusher-gelijktijdig.md) — afduwer + takt-cyclus parallel; iEersteDoos/rCheckLengteBaan, dubbele-slag-fix, harde L-450 cap (wacht-stap 22)
+- [As infinite: SW-limiet + velocity-jog](as-infinite-swlimit-en-velocityjog.md) — bInfinite schakelt SW-limieten niet uit (min=max=0 nodig); manuele velocity-jog (sintStartVel) ontbrak in FB_AxeMontech_Sercos_LMC, toegevoegd
+- [FB_Aanvoer_Dozen_2 band + klep](fb-aanvoer-dozen-2-band-klep.md) — versie 2 met transportband + tegenhoud-klep i.p.v. dozenvormer+spreider; fbAanvoerDozen omgetypt, volledige oude interface behouden

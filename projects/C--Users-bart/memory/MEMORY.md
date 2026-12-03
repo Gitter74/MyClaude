@@ -1,0 +1,1 @@
+- [AssistantGateway proxy](assistantgateway-proxy.md) — global MCP; kies machine in sessie via connect_machine

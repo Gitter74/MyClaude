@@ -1,0 +1,1 @@
+- [Win11 25H2 FirstBoot rollback](win11-25h2-firstboot-rollback.md) — recurring 0xC1900101 feature-update failure; hangs at FirstBoot, suspect ST2220L DU driver + RMM agent

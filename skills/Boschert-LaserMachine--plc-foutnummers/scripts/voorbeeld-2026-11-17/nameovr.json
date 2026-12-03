@@ -1,0 +1,19 @@
+{
+ "{1}-error": "Axis_error",
+ "{1}-error (stop all)": "Axis_error_stop_all",
+ "Error {1}: {2}": "Loader_motor_error",
+ "Error homing {1}: {2}": "Error_homing_axis_motor_error",
+ "GCode {1} not found!": "GCode_not_found",
+ "Timeout waiting for height sensor calibration to start": "Timeout_height_sensor_calibration_start",
+ "Timeout waiting for height sensor calibration to finish": "Timeout_height_sensor_calibration_finish",
+ "Timeout waiting for Voith hydraulic command to be accepted": "Timeout_Voith_command_accepted",
+ "Timeout waiting for Voith hydraulic command to finish": "Timeout_Voith_command_finish",
+ "Error positioning die: {1}": "Error_positioning_die_info",
+ "Error positioning stripper: {1}": "Error_positioning_stripper_info",
+ "Error setting position during homing {1}": "Error_setting_position_during_homing_axis",
+ "Loader setting astSortingTablePositions[2] must have a lower position than [1]": "Loader_setting_sorting_table_position",
+ "Loader setting astSortingTablePositions[2] must not have a higher velocity than [1]": "Loader_setting_sorting_table_velocity",
+ "SAFETY: EMCY stop drives because of position difference Y-Y2": "SAFETY_EMCY_stop_position_difference_Y_Y2",
+ "SAFETY: EMCY stop drives because of position difference X": "SAFETY_EMCY_stop_position_difference_X",
+ "Error resetting errors {1}": "Error_resetting_errors_axis"
+}

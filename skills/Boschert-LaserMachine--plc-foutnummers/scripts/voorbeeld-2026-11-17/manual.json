@@ -1,0 +1,31 @@
+{
+ "PRG_MoveSortingToFront|62": {
+  "T": "Error moving sorting table",
+  "text": "TR",
+  "info": "fbExecuteMotionProfile.q_sError"
+ },
+ "PRG_PortalLoader|53": {
+  "T": "Loader config invalid",
+  "text": "TR",
+  "info": "q_sError"
+ },
+ "PRG_Homing_PortalLoader|28": {
+  "T": "Loader config invalid",
+  "text": "TR",
+  "info": "sError"
+ },
+ "PRG_Homing_PortalLoader|48": {
+  "T": "Loader config invalid",
+  "text": "TR",
+  "info": "sError"
+ },
+ "PRG_Voith_Hydraulic|535": {
+  "T": "Voith command error",
+  "text": "TR",
+  "info": "q_sCmdError"
+ },
+ "PRG_PositionStripper|86": {
+  "T": "New Stripper position to high",
+  "text": "TR"
+ }
+}

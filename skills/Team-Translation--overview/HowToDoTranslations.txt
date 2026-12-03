@@ -1,0 +1,30 @@
+Vertalen van teksten in een Boschert project (zoals combilaser,fiberlaser, 4020, ...)
+
+Alle teksten die met de HMI gecommuniceerd worden moeten vertaald kunnen worden.
+In de BOS_Common folder wordt dit gedaan via de FC_TransC() functie
+In de PortalLoader folder wordt dit gedaan via de FC_TransP() functie
+In al de rest wordt dit gedaan via de FC_Trans() functie
+De functie bevat de nr van de tekst, en de tekst zelf.
+Deze nummers moeten zoveel mogelijk behouden blijven en uniek zijn.
+Voor elke FC_Transx functie start de nummering van 0
+
+De in houd FB_Diagnostics.AddToList() methods moet niet vertaald worden.
+Andere teksten die niet vertaald moeten worden hebben //NOTRANS achter de tekst of op het einde van de lijn
+Als bovenaan de FB body, PRG body, action, method de melding (*NOTRANSPOU*) staat, moet dit ook niet vertaald worden.
+
+In de tekst binnen de FC_Transx funtie mag er geen een MergeStringsx() of FB_ManipulationStrings.Mergex() functie staan.
+Samenvoegen van teksten en variabelen gebeurt via de FC_MakeText_EXTx functie()
+
+Teksten die vertaald moeten worden, zijn de teksten die naar de HMI gaan (statussen, errors, ...)
+Teksten die niet vertaald moeten worden :
+- communicatie teksten (buiten statussen) (vb. communicatie met VOITH controller)
+- teksten die alleen maar 1 of 2 letters + nog cijfers bevatten. Teksten die niet echt een betekenis hebben
+- teksten die geen woorden zijn : bvb "{1} {2}"
+
+Van alle teksten moet dan een textfile gemaakt worden :
+common.plc.txt : alle teksten uit BOS_Common folder
+loader.plc.txt : alle testen uit PortalLoader folder
+fiber.plc.txt : alle teksten uit het algemene programma (de rest)
+
+Indien bestaande txt files : de nummers zoveel mogelijk aanhouden
+Melden indien conflicterende nummers.
